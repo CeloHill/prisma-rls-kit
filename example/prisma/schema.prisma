@@ -1,0 +1,19 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated"
+}
+
+model Tenant {
+  id   String @id
+  name String
+}
+
+model Note {
+  id       Int     @id @default(autoincrement())
+  tenantId String?
+  body     String
+}

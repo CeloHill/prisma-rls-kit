@@ -1,0 +1,25 @@
+{
+  "name": "prisma-rls-kit",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "generate:example": "cd example && prisma generate",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@types/node": "^22.18.0",
+    "@types/pg": "^8.15.0",
+    "prisma": "^7.10.1",
+    "typescript": "^5.9.3"
+  }
+}
